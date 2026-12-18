@@ -1,0 +1,14 @@
+{
+  "trade_date": "2026-12-17",
+  "fetched_at_utc": "2026-12-18T01:29:25+00:00",
+  "source": "yahoo finance via yfinance 1.9.0",
+  "underlyings": {},
+  "vix": {
+    "close": 20.3799991607666,
+    "date": "2026-12-17"
+  },
+  "rates": {
+    "source": "treasury",
+    "asof": "2026-12-17"
+  }
+}
