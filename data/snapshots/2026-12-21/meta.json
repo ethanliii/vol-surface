@@ -1,0 +1,57 @@
+{
+  "trade_date": "2026-12-21",
+  "fetched_at_utc": "2026-12-22T03:19:03+00:00",
+  "source": "yahoo finance via yfinance 1.9.0",
+  "underlyings": {
+    "SPX": {
+      "close": 7349.16015625,
+      "close_date": "2026-12-21",
+      "n_quotes": 21010,
+      "n_expiries": 50
+    },
+    "JPM": {
+      "close": 305.92999267578125,
+      "close_date": "2026-12-21",
+      "earnings_dates": [
+        "2027-01-14"
+      ],
+      "n_quotes": 1004,
+      "n_expiries": 11
+    },
+    "NFLX": {
+      "close": 63.06999969482422,
+      "close_date": "2026-12-21",
+      "earnings_dates": [
+        "2027-01-21"
+      ],
+      "n_quotes": 2461,
+      "n_expiries": 11
+    },
+    "TSLA": {
+      "close": 391.5400085449219,
+      "close_date": "2026-12-21",
+      "earnings_dates": [
+        "2027-01-27"
+      ],
+      "n_quotes": 3246,
+      "n_expiries": 16
+    },
+    "META": {
+      "close": 722.489990234375,
+      "close_date": "2026-12-21",
+      "earnings_dates": [
+        "2027-01-27"
+      ],
+      "n_quotes": 3729,
+      "n_expiries": 16
+    }
+  },
+  "vix": {
+    "close": 17.0,
+    "date": "2026-12-21"
+  },
+  "rates": {
+    "source": "treasury",
+    "asof": "2026-12-21"
+  }
+}
